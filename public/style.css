@@ -1,0 +1,55 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Print Styles */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    .no-print {
+        display: none !important;
+    }
+    #printArea, #printArea * {
+        visibility: visible;
+        display: block !important;
+    }
+    #printArea {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        max-width: 300px; /* Standard receipt printer width */
+        font-family: monospace;
+        font-size: 12px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    th, td {
+        padding: 5px 0;
+        text-align: left;
+    }
+    .text-end {
+        text-align: right;
+    }
+    .text-center {
+        text-align: center;
+    }
+    hr {
+        border-top: 1px dashed #000;
+        margin: 10px 0;
+    }
+}
